@@ -1,0 +1,28 @@
+{
+  "colors": {
+    "primary": {
+      "red": "#FF6B35",
+      "orange": "#FFA500"
+    },
+    "neutral": {
+      "white": "#FFFFFF",
+      "darkGray": "#1A1A1A",
+      "mediumGray": "#6B6B6B",
+      "lightGray": "#F5F5F5",
+      "border": "#E0E0E0",
+      "divider": "#CCCCCC"
+    },
+    "functional": {
+      "success": "#4CAF50",
+      "warning": "#FFC107",
+      "error": "#E53935",
+      "info": "#2196F3"
+    },
+    "state": {
+      "hover": "#E55A2B",
+      "active": "#CC4A22",
+      "disabled": "#CCCCCC",
+      "overlay": "rgba(0, 0, 0, 0.5)"
+    }
+  }
+}
